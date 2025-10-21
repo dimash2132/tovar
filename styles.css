@@ -1,0 +1,86 @@
+    :root{
+      --primary:#0078D7;
+      --accent:#33A1FF;
+      --bg:#F5F7FA;
+      --text:#333333;
+      --muted:#666666;
+      --header-bg:#003366;
+      --btn-height:48px;
+      --radius:8px;
+      --max-width:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:'Open Sans',system-ui,Arial,sans-serif;background:var(--bg);color:var(--text)}
+    a{color:var(--primary);text-decoration:none}
+    .wrap{max-width:var(--max-width);margin:40px auto;background:white;border-radius:6px;overflow:hidden;box-shadow:0 6px 30px rgba(0,0,0,0.06)}
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+    /* Header */
+    header{background:linear-gradient(0deg, rgba(0,51,102,1) 0%, rgba(0,51,102,1) 100%);color:white}
+    .top{display:flex;align-items:center;justify-content:space-between;padding:22px 40px}
+    .logo{display:flex;align-items:center;gap:14px;font-weight:800;font-family:'Montserrat',sans-serif;font-size:20px}
+    .logo .mark{width:46px;height:46px;border-radius:6px;background:linear-gradient(180deg,var(--primary),#005bb5);display:inline-flex;align-items:center;justify-content:center;color:white}
+    nav{display:flex;gap:22px;align-items:center}
+    nav a{color:rgba(255,255,255,0.95);font-weight:600}
+    .cta{background:white;color:var(--header-bg);padding:10px 14px;border-radius:8px;font-weight:700}
+
+    /* Hero */
+    .hero{background:linear-gradient(180deg,var(--primary),#005aa0);padding:80px 40px;color:white}
+    .hero-inner{max-width:900px;margin:0 auto;text-align:left}
+    .hero h1{font-family:'Montserrat',sans-serif;font-size:48px;margin:0 0 18px}
+    .hero p{font-size:18px;line-height:1.6;color:rgba(255,255,255,0.9);margin:0 0 26px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;height:var(--btn-height);padding:0 20px;background:rgba(255,255,255,0.12);border-radius:10px;border:1px solid rgba(255,255,255,0.12);color:white;font-weight:700}
+
+    /* Content */
+    .content{
+    padding:48px 40px
+}
+    .about{display:flex;
+    gap:28px;align-items:flex-start}
+    .about .icon{width:76px;height:76px;background:#eef5fb;border-radius:12px;
+    display:flex;align-items:center;justify-content:center}
+    .about h2{font-family:'Montserrat',sans-serif;font-size:24px;margin:0}
+    .about p{color:var(--muted);margin-top:10px;max-width:820px}
+
+    h3.section-title{font-family:'Montserrat',sans-serif;text-align:center;margin:36px 0 18px;font-size:26px}
+    .services{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:14px 0 28px}
+    .card{background:#f6f9fc;border-radius:10px;padding:26px;text-align:center;min-height:110px;display:flex;flex-direction:column;justify-content:center}
+    .card h4{margin:0 0 8px;font-family:'Montserrat',sans-serif}
+    .card p{margin:0;color:var(--muted);font-size:14px}
+    .center-btn{display:flex;justify-content:center;margin-top:18px}
+    .primary-btn{background:var(--primary);color:white;border:none;padding:12px 22px;border-radius:10px;font-weight:700;height:var(--btn-height)}
+
+    /* Footer */
+    footer{background:var(--header-bg);color:white;padding:26px 40px;display:flex;justify-content:space-between;align-items:center}
+    .contacts{display:flex;flex-direction:column;gap:6px}
+    .socials{display:flex;gap:12px}
+    .socials a{display:inline-flex;width:36px;height:36px;border-radius:50%;align-items:center;justify-content:center;background:rgba(255,255,255,0.12);color:white;text-decoration:none}
+
+    /* Responsive / mobile */
+    .hamburger{display:none;cursor:pointer}
+    @media(max-width:900px){
+      .wrap{margin:20px}
+      .hero h1{font-size:36px}
+      .services{grid-template-columns:repeat(2,1fr)}
+      nav{display:none}
+      .hamburger{display:block}
+    }
+    @media(max-width:480px){
+      .top{padding:14px}
+      .hero{padding:36px 20px}
+      .hero-inner{padding:0}
+      .hero h1{font-size:26px}
+      .hero p{font-size:15px}
+      .content{padding:18px}
+      .about{flex-direction:row;gap:14px}
+      .services{grid-template-columns:1fr;gap:12px}
+      .logo{font-size:16px}
+      footer{padding:18px}
+    }
+
+    /* Small helper styles */
+    .container{max-width:var(--max-width);margin:0 auto}
